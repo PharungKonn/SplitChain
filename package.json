@@ -1,0 +1,23 @@
+{
+  "name": "splitchain-final",
+  "version": "3.1.0",
+  "private": true,
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "node": "hardhat node",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost",
+    "frontend:install": "npm --prefix frontend install",
+    "frontend:dev": "npm --prefix frontend run dev",
+    "frontend:build": "npm --prefix frontend run build"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "^3.0.8",
+    "@nomicfoundation/hardhat-chai-matchers": "hh2",
+    "chai": "^4.5.0",
+    "hardhat": "2.29.0"
+  },
+  "dependencies": {
+    "ethers": "^6.13.4"
+  }
+}
