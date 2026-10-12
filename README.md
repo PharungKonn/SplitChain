@@ -1,6 +1,6 @@
 # SplitChain Final V3.1
 
-A presentation-ready redesign of SplitChain. The Solidity/Hardhat backend stays intentionally stable while the frontend has been rebuilt as a premium fintech-style DApp.
+a redesign of SplitChain. The Solidity/Hardhat backend stays intentionally stable while the frontend has been rebuilt as a premium fintech-style DApp.
 
 ## What V3 adds
 
